@@ -35,9 +35,9 @@
     "motivo": null
   },
   "Cetrogar": {
-    "fallas": 1,
+    "fallas": 0,
     "avisado": false,
-    "motivo": "error en el catálogo: HTTP Error 504: Gateway Time-out"
+    "motivo": null
   },
   "Naldo": {
     "fallas": 0,
