@@ -25,9 +25,9 @@
     "motivo": null
   },
   "Coppel": {
-    "fallas": 0,
+    "fallas": 1,
     "avisado": false,
-    "motivo": null
+    "motivo": "error en el catálogo: HTTP Error 503: Service Unavailable"
   },
   "Oncity": {
     "fallas": 0,
@@ -35,9 +35,9 @@
     "motivo": null
   },
   "Cetrogar": {
-    "fallas": 0,
+    "fallas": 1,
     "avisado": false,
-    "motivo": null
+    "motivo": "error en el catálogo: HTTP Error 503: Service Unavailable"
   },
   "Naldo": {
     "fallas": 0,
