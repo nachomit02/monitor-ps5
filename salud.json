@@ -60,9 +60,9 @@
     "motivo": null
   },
   "Megatone": {
-    "fallas": 1,
+    "fallas": 0,
     "avisado": false,
-    "motivo": "error en el buscador: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.megatone.net/?s=playstation+5\", waiting until \"domcontentloaded\"\n"
+    "motivo": null
   },
   "Casadelaudio": {
     "fallas": 0,
