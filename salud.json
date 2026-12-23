@@ -30,7 +30,7 @@
     "motivo": null
   },
   "Oncity": {
-    "fallas": 1,
+    "fallas": 2,
     "avisado": false,
     "motivo": "error en el catálogo: HTTP Error 500: Internal Server Error"
   },
