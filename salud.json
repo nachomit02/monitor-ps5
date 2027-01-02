@@ -60,12 +60,12 @@
     "motivo": null
   },
   "Megatone": {
-    "fallas": 4,
+    "fallas": 5,
     "avisado": true,
     "motivo": "error en el buscador: Page.goto: net::ERR_CONNECTION_REFUSED at https://www.megatone.net/?s=playstation+5\nCall log:\n  - navigating to \"https://www.megatone.net/?s=playstati"
   },
   "Casadelaudio": {
-    "fallas": 4,
+    "fallas": 5,
     "avisado": true,
     "motivo": "error en el buscador: Page.goto: Navigation to \"https://casadelaudio.com/tecnologia/consolas/play-station-5.html\" is interrupted by another navigation to \"chrome-error://ch"
   }
